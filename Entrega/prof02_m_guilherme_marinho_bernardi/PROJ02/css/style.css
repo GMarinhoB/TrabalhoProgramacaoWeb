@@ -1,0 +1,151 @@
+
+header
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#conteiner
+{
+    width: 80vw;
+    height: 800px;
+    border: 2px solid black;
+    background-color: lightgray;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+#conteiner p
+{
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    padding-top: 10px;
+}
+
+p#dataAtual
+{
+    position: fixed;
+    top: 0;
+    right: 2vw;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+#processa
+{
+     display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#processa label
+{
+    font-size: 20px;
+    font-weight: bold;
+    align-self: left;
+}
+
+button
+{
+    margin-top: 10px;
+    width: 100px;
+    height: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: white;
+    border: none;
+}
+
+button:hover
+{
+    color: white;
+    background-color: rgb(182, 182, 182);
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+
+#derrubar {
+    position: fixed;
+    top: 0;
+    left: 2vw;
+    height: 5vh;
+    background-color: rgb(189, 189, 189);
+    border: none;
+}
+
+#derrubar:hover {
+    cursor: pointer;
+    background-color: rgb(82, 82, 82);
+    color: white;
+}
+
+@keyframes cair {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    50% {
+        transform: translateY(50px) rotate(5deg);
+        opacity: 0.9;
+    }
+    100% {
+        transform: translateY(100vh) rotate(45deg);
+        opacity: 0;
+    }
+}
+
+body.caindo {
+    animation: cair 2s forwards;
+}
+
+#listar {  
+    position: fixed;       
+    margin-top: 10px;
+    width: 100px;
+    height: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: white;
+    border: none;
+    text-align: center;
+    display: flex;
+    justify-content: center;  
+    align-items: center;  
+}
+
+#listar:hover {
+    color: white;
+    background-color: rgb(182, 182, 182);
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+#resultado table {
+    margin: 20px auto; 
+    border-collapse: collapse;
+}
+
+#resultado th, #resultado td {
+    padding: 10px 15px;
+    border: 1px solid black;
+    text-align: center;
+}

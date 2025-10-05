@@ -1,0 +1,421 @@
+/*
+COLOR PALETTE
+#004146 - Very Dark Cyan
+#018076 - Dark Cyan
+#03bfb5 - Cyan
+#949398 - Dark Gray
+#EFF5F9 - Very Light Gray
+*/
+@font-face {
+    font-family: 'Mercedes';
+    src: url(../Fonts/Labrada-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+ul
+{
+    text-decoration: none;
+    list-style: none;
+}
+
+body
+{
+    background-color: #EFF5F9;
+    font: 17px "Mercedes" Arial, sans-serif;
+    margin: 0;
+    padding-top: 60px; 
+}
+
+a
+{
+    text-decoration: none;
+    color: black;
+}
+
+#container
+{
+    background: url(../img/Mercedes2017.png) no-repeat right;
+    width: 80%;
+    margin: 0 auto;
+}
+
+#logo h1
+{
+    float: left;
+}
+
+#logo a 
+{
+    width: 150px;
+    height: 150px;
+    display: block;
+    background: url(../img/MercedesLogo.png) no-repeat;
+    text-indent: -9999px;
+}
+
+header
+{
+    padding: 15px 0;
+    height: 180px;
+}
+
+
+#menu {
+    background: #8c9194;
+    height: 43px;
+    padding-right: 18px;
+    border-radius: 10px;
+    position: fixed;     
+    top: 0;              
+    left: 0;
+    right: 0;            
+    z-index: 1000;       
+    width: 20%;   
+}
+
+#menu ul, #menu li {
+	margin: 0 auto;
+	padding: 0;
+	list-style: none
+}
+
+#menu ul {
+	width: 100%;
+	text-align: center;
+}
+
+#menu li {
+	display: inline-block;
+	position: relative;
+}
+
+#menu a {
+	display: block;
+	line-height: 43px;
+	padding: 0 14px;
+	text-decoration: none;
+	color: #FFFFFF;
+	font-size: 16px;
+}
+
+#menu li a:hover {
+	color: #000000;
+	background: #EFF5F9;
+}
+
+#conteudo
+{
+    width: 70%;
+    float: left;
+}
+
+aside
+{
+    margin-top: 70px;
+    width: 25%;
+    float: right;
+
+}
+
+section#email
+{
+    padding: 10px;
+    margin-top: 10px;
+    color: #2a838a;
+}
+
+h4
+{
+    text-transform: uppercase;
+    padding-bottom: 3px;
+    margin-bottom: 0;
+}
+
+input
+{
+    height: 20px;
+    width: 80px;
+    background-color: #EFF5F9;
+    border: none;
+    font-size: 1em
+}
+
+input.campo
+{
+    border: none;
+    border-bottom: 1px solid #8c9194;
+    background: transparent;
+    width: 90%;
+    color: #2a838a;
+}
+
+input.botao
+{
+    background-color: #8c9194;
+    color: white;
+    width: 90%;
+    height: 40px;
+    font-size: 1.2em;
+}
+
+input.botao:hover
+{
+    background-color: #018076;
+    cursor: pointer;
+}
+
+
+fieldset
+{
+    border: none;
+    legend
+    {
+        display: none;
+    }
+}
+
+section h3
+{
+    margin: 3%;
+}
+
+#depoimento
+{
+    color: #2a838a;
+    font-style: italic;
+    font-weight: bolder;
+    font-size: 18px;
+}
+
+#depoimento p
+{
+    margin: 10px;
+}
+
+#depoimento p#Citacao
+{
+    text-align: right;
+}
+
+audio
+{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+}
+
+html
+{
+    scroll-behavior: smooth;
+}
+
+.slider 
+{
+  width: 100%;       
+  overflow: hidden;   
+  margin: 20px auto;
+}
+
+.slides-pilotos 
+{
+  display: flex;
+  width: 200%; 
+  animation: slide 9s infinite; 
+}
+
+.slides-pilotos img 
+{
+  object-fit: cover;
+}
+
+#titulos li
+{
+    color: #2a838a;
+}
+
+@keyframes slide 
+{
+  0%   { transform: translateX(0); }
+  45%  { transform: translateX(0); }
+  50%  { transform: translateX(-400px); }
+  95%  { transform: translateX(-400px); }
+  100% { transform: translateX(0); }
+}
+
+/* Estilos mobile */
+@media (max-width: 400px) {
+
+    #logo a
+    {
+        background-size: 100%;
+        width: 50px;
+        height: 50px;
+    }
+
+    #container
+    {
+        width: 400px;
+        max-width: 400px;
+        margin: 0 auto;
+        background-size: 50%;
+    }
+
+    #menu 
+    {
+    height: 43px;
+    border-radius: 0px;
+    width: 400px;
+    }
+    
+    #conteudo
+    {
+    width: 100%;
+    float: left;
+    }
+
+    aside
+    {
+    float: left;
+    width: 100%;
+    }
+
+    audio
+    {
+        width: 10%;
+    }
+
+    .slider 
+    {
+    width: 100%;       
+    height: 250px;      
+    margin: 20px auto;
+    }
+
+    .slides-pilotos 
+    {
+    width: 200%; 
+    }
+
+    .slides-pilotos img 
+    {
+    width: 100%;
+    height: 200px;
+    }
+}
+
+
+/*Estilo Tablet*/
+
+@media (max-width: 999px) and (min-width: 401px) {
+    #logo a
+    {
+        background-size: 100%;
+        width: 15vw;
+        height: 15vw;
+        max-width: 100px;
+        max-height: 100px;
+    }
+
+    #container
+    {
+ 
+        width: 80%;
+        min-width: 500px;
+        margin: 0 auto;
+        background-size: 50%;
+    }
+
+    #menu 
+    {
+    width: 80%;
+    min-width: 500px;
+    margin: 0 auto;
+    }
+    
+    #conteudo
+    {
+    width: 100%;
+    float: left;
+    }
+
+    aside
+    {
+    float: left;
+    width: 100%;
+    }
+
+    audio
+    {
+        width: 10%;
+    }
+
+    .slider 
+    {
+    width: 100%;       
+    height: 400px;      
+    margin: 20px auto;
+    }
+
+    .slides-pilotos 
+    {
+    width: 200%; 
+    }
+
+    .slides-pilotos img 
+    {
+    width: 100%;
+    height: 400px;
+    }
+
+    @keyframes slide 
+    {
+    0%   { transform: translateX(0); }
+    45%  { transform: translateX(0); }
+    50%  { transform: translateX(-50%); }
+    95%  { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+    }
+}
+
+/*Estilo pc*/
+@media (min-width: 1000px)
+{
+    #container
+    {
+        min-width: 1000px;
+    }
+
+    #menu
+    {
+        min-width: 1000px;
+        margin: 0 auto;
+    }
+
+    .slider
+    {
+        width: 100%;
+        height: 400px;
+    }
+
+    .slides-pilotos
+    {
+        height: 400px;
+    }
+
+    .slides-pilotos img
+    {
+        height: 400px;
+        width: 100%;
+    }
+
+    @keyframes slide 
+    {
+    0%   { transform: translateX(0); }
+    45%  { transform: translateX(0); }
+    50%  { transform: translateX(-50%); }
+    95%  { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+    }
+
+}
